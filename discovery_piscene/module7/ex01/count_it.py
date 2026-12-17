@@ -2,7 +2,7 @@
 import sys
 
 
-if len(sys.argv) != 2:
+if len(sys.argv) < 2:
     print("none")
 else:
     print(f"parameters: {len(sys.argv) - 1}")
